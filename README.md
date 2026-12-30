@@ -2,7 +2,7 @@
 
 Fictional FIN and XML pairs for learning and migration testing. These files contain no live transactions. This collection is independent of Swift and ISO. It cannot certify market compliance.
 
-Each folder contains one FIN input and one XML file. For **comparison** the XML is a second input, often deliberately different. For **conversion** it is a hand-written expected result under the example choices. Compare XML ignoring whitespace between tags. A matching result covers selected fields only.
+Each single-page folder contains one FIN input and one XML file. For **comparison** the XML is a second input, often deliberately different. For **conversion** it is a hand-written expected result under the example choices. Compare XML ignoring whitespace between tags. A matching result covers selected fields only.
 
 [Browse examples](https://mtmxdesk.com/guides/examples) · [How results are tested](https://mtmxdesk.com/guides/methodology) · [Checks and limitations](https://mtmxdesk.com/guides/iso20022-xml-validation)
 
@@ -12,11 +12,17 @@ Each folder contains one FIN input and one XML file. For **comparison** the XML 
 - Match MT535 to semt.002 by account, ISIN and safekeeping place. At the US location, 25 units move from available to unavailable in the comparison XML. Both totals are 1,000.
 - Follow the MT543 instruction through MT543 CANC to MT548 CAST. Match PREV to the original instruction and RELA to the cancellation request. The reply is pending.
 
+## Multi-page custody test
+
+Open the three FIN files from [MT535 and semt.002.001.12](./securities/mt535-semt002-pages/) on one side of Compare and both XML files on the other. Try any order. The three positions line up across different page boundaries. All aggregate quantities agree. In the US position, available units are 750 vs 725 and unavailable units are 250 vs 275.
+
+Remove MT page 2 to see the gap. Include it twice to test an identical resend. Change the second copy to see the conflict. [Holdings guide](https://mtmxdesk.com/guides/mt535-semt002-holdings)
+
 ## Edge cases
 
 The MT210 notification lacks a debtor. The MT202 COV underlying name differs. The MT940 statements each balance while the second debit differs by USD 50. The minimal conversion has no UETR. These are intentional review exercises. Never send a sample to a production network or submit live messages in an issue.
 
-## Expected results for MT–MX Diff 0.9.5
+## Expected results for MT–MX Diff 0.9.6
 
 ### Payments
 
