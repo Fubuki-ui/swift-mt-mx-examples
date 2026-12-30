@@ -6,16 +6,17 @@ Each folder contains one FIN input and one XML file. For **comparison** the XML 
 
 [Browse examples](https://mtmxdesk.com/guides/examples) · [How results are tested](https://mtmxdesk.com/guides/methodology) · [Checks and limitations](https://mtmxdesk.com/guides/iso20022-xml-validation)
 
-## Two tests to start with
+## Three tests to start with
 
 - Compare the MT103 and pacs.008 pair. Expect two differences, USD 50 and one settlement day. Try the separate standard conversion pair to see the unchanged amount and date.
+- Match MT535 to semt.002 by account, ISIN and safekeeping place. At the US location, 25 units move from available to unavailable in the comparison XML. Both totals are 1,000.
 - Follow the MT543 instruction through MT543 CANC to MT548 CAST. Match PREV to the original instruction and RELA to the cancellation request. The reply is pending.
 
 ## Edge cases
 
 The MT210 notification lacks a debtor. The MT202 COV underlying name differs. The MT940 statements each balance while the second debit differs by USD 50. The minimal conversion has no UETR. These are intentional review exercises. Never send a sample to a production network or submit live messages in an issue.
 
-## Expected results for MT–MX Diff 0.9.4
+## Expected results for MT–MX Diff 0.9.5
 
 ### Payments
 
@@ -41,7 +42,7 @@ The MT210 notification lacks a debtor. The MT202 COV underlying name differs. Th
 | [MT210 vs camt.057 example](./cash-reporting/mt210-camt057/) | camt.057.001.06 | Needs review (14 unchecked) | The notice announces expected funds of USD 1,200,000.50. Inspect the message error before using this as a test input. | [Case](https://mtmxdesk.com/guides/example-mt210-camt057) |
 | [MT920 vs camt.060 example](./cash-reporting/mt920-camt060/) | camt.060.001.05 | Needs review (12 unchecked) | Field 12 requests an MT941 report. Follow reference RQT2612151245 into the MT941 example and distinguish request from response. | [Case](https://mtmxdesk.com/guides/example-mt920-camt060) |
 
-### Securities settlement
+### Securities holdings and settlement
 
 | Files | XML version | Expected outcome | What to inspect | Reproduce |
 |---|---|---|---|---|
@@ -57,6 +58,9 @@ The MT210 notification lacks a debtor. The MT202 COV underlying name differs. Th
 | [MT541 cancellation vs sese.020 example](./securities/mt541canc-sese020/) | sese.020.001.09 | Needs review (11 unchecked) | Follow PREV from FICT541X001 to the original receipt FICT541B001. A cancellation request alone leaves the outcome open. | [Case](https://mtmxdesk.com/guides/example-mt541canc-sese020) |
 | [MT543 cancellation vs sese.020 example](./securities/mt543canc-sese020/) | sese.020.001.09 | Needs review (13 unchecked) | Trace the cancellation request FICT543X001 back to FICT543D001 and forward to the MT548 cancellation status. | [Case](https://mtmxdesk.com/guides/example-mt543canc-sese020) |
 | [MT548 cancellation status vs sese.027 example](./securities/mt548cast-sese027/) | sese.027.001.09 | Needs review (10 unchecked) | CPRC and CANP report a pending cancellation. Follow RELA to FICT543X001 before looking up the original delivery. | [Case](https://mtmxdesk.com/guides/example-mt548cast-sese027) |
+| [MT535 vs semt.002 example with a 25-unit difference](./securities/mt535-semt002/) | semt.002.001.12 | Different (8 unchecked) | The US position totals 1,000 on both sides. Available falls from 750 to 725 and unavailable rises from 250 to 275. The GB position is unchanged. | [Case](https://mtmxdesk.com/guides/example-mt535-semt002) |
+| [MT535 consolidated holdings and semt.002 sub-accounts](./securities/mt535-semt002-sub-accounts/) | semt.002.001.12 | Needs review (8 unchecked) | Match the sub-account IDs despite the reversed order. N50 in sub-account B corresponds to SHOR and 50 units. | [Case](https://mtmxdesk.com/guides/example-mt535-semt002-sub-accounts) |
+| [MT535 with no holdings and an empty semt.002 report](./securities/mt535-semt002-empty/) | semt.002.001.12 | Needs review (8 unchecked) | ACTI N and a false activity indicator omit positions. An empty statement is different from a reported zero balance. | [Case](https://mtmxdesk.com/guides/example-mt535-semt002-empty) |
 
 ### MT103 conversion
 
