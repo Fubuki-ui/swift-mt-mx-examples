@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:sese.027.001.09">
+  <SctiesTxCxlReqStsAdvc>
+    <CxlReqRef>FICT543X001</CxlReqRef>
+    <TxId>
+      <AcctOwnrTxId>
+        <SctiesSttlmTxId>
+          <TxId>FICT543D001</TxId>
+          <SctiesMvmntTp>DELI</SctiesMvmntTp>
+          <Pmt>APMT</Pmt>
+        </SctiesSttlmTxId>
+      </AcctOwnrTxId>
+    </TxId>
+    <PrcgSts>
+      <PdgCxl>
+        <Rsn>
+          <Cd><Cd>CONF</Cd></Cd>
+        </Rsn>
+      </PdgCxl>
+    </PrcgSts>
+    <TxDtls>
+      <SfkpgAcct><Id>FICT-000444</Id></SfkpgAcct>
+      <FinInstrmId>
+        <ISIN>DE00FICT0047</ISIN>
+      </FinInstrmId>
+      <SttlmQty><Qty><FaceAmt>100000</FaceAmt></Qty></SttlmQty>
+      <SttlmAmt>
+        <Amt Ccy="EUR">101850</Amt>
+        <CdtDbtInd>CRDT</CdtDbtInd>
+      </SttlmAmt>
+      <TradDt><Dt><Dt>2026-04-16</Dt></Dt></TradDt>
+      <SttlmDt><Dt><Dt>2026-04-20</Dt></Dt></SttlmDt>
+      <RcvgSttlmPties>
+        <Dpstry><Id><AnyBIC>FCSDDEFF</AnyBIC></Id></Dpstry>
+        <Pty1><Id><AnyBIC>CPTYDEFF</AnyBIC></Id></Pty1>
+      </RcvgSttlmPties>
+    </TxDtls>
+  </SctiesTxCxlReqStsAdvc>
+</Document>

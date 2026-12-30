@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08"><FIToFICstmrCdtTrf><GrpHdr><MsgId>SYN-MSG-0001</MsgId><CreDtTm>2026-12-15T09:30:00+00:00</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>INDA</SttlmMtd></SttlmInf></GrpHdr>
+<CdtTrfTxInf><PmtId><InstrId>SYNREF0003</InstrId><EndToEndId>SYN-E2E-0001</EndToEndId><UETR>3f2b8c1e-7a4d-4e9b-9c1a-5d6e7f8a9b0c</UETR></PmtId><PmtTpInf><LclInstrm><Prtry>CRED</Prtry></LclInstrm></PmtTpInf>
+<IntrBkSttlmAmt Ccy="GBP">250.75</IntrBkSttlmAmt><IntrBkSttlmDt>2027-03-01</IntrBkSttlmDt><ChrgBr>SHAR</ChrgBr><InstgAgt><FinInstnId><BICFI>SYNAUS30XXX</BICFI></FinInstnId></InstgAgt><InstdAgt><FinInstnId><BICFI>SYNBGB20XXX</BICFI></FinInstnId></InstdAgt>
+<Dbtr><Nm>GAMMA SYNTHETIC PLC</Nm><PstlAdr><AdrLine>2/1 EXAMPLE STREET</AdrLine><AdrLine>3/GB/EXAMPLETOWN</AdrLine></PstlAdr></Dbtr><DbtrAcct><Id><Othr><Id>SYN-ACC-50</Id></Othr></Id></DbtrAcct>
+<DbtrAgt><FinInstnId><BICFI>SYNCGB2LXXX</BICFI></FinInstnId></DbtrAgt><CdtrAgt><FinInstnId><BICFI>SYNDDEFFXXX</BICFI></FinInstnId></CdtrAgt>
+<Cdtr><Nm>DELTA SYNTHETIC AG</Nm><PstlAdr><AdrLine>2/2 MUSTERWEG</AdrLine><AdrLine>3/DE/MUSTERSTADT</AdrLine></PstlAdr></Cdtr><CdtrAcct><Id><Othr><Id>SYN-ACC-59</Id></Othr></Id></CdtrAcct>
+</CdtTrfTxInf></FIToFICstmrCdtTrf></Document>

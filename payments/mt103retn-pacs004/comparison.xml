@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.004.001.09">
+  <PmtRtr>
+    <GrpHdr>
+      <MsgId>DEMO-RT10326121701</MsgId>
+      <CreDtTm>2026-12-17T10:02:41-05:00</CreDtTm>
+      <NbOfTxs>1</NbOfTxs>
+      <SttlmInf>
+        <SttlmMtd>INDA</SttlmMtd>
+      </SttlmInf>
+    </GrpHdr>
+    <TxInf>
+      <RtrId>RT10326121701</RtrId>
+      <OrgnlGrpInf>
+        <OrgnlMsgId>DEMO-PX10326121501</OrgnlMsgId>
+        <OrgnlMsgNmId>pacs.008.001.08</OrgnlMsgNmId>
+      </OrgnlGrpInf>
+      <OrgnlInstrId>PX10326121501</OrgnlInstrId>
+      <OrgnlEndToEndId>NOTPROVIDED</OrgnlEndToEndId>
+      <OrgnlUETR>ca37111e-4e75-439d-bf3f-f9c3a4820f79</OrgnlUETR>
+      <OrgnlIntrBkSttlmAmt Ccy="USD">18425.50</OrgnlIntrBkSttlmAmt>
+      <RtrdIntrBkSttlmAmt Ccy="USD">18425.50</RtrdIntrBkSttlmAmt>
+      <IntrBkSttlmDt>2026-12-17</IntrBkSttlmDt>
+      <ChrgBr>SHAR</ChrgBr>
+      <InstgAgt>
+        <FinInstnId>
+          <BICFI>QVLTUS30XXX</BICFI>
+        </FinInstnId>
+      </InstgAgt>
+      <InstdAgt>
+        <FinInstnId>
+          <BICFI>XANDUS30XXX</BICFI>
+        </FinInstnId>
+      </InstdAgt>
+      <RtrChain>
+        <Dbtr>
+          <Pty>
+            <Nm>MALLOW DEMO GLASS LTD</Nm>
+          </Pty>
+        </Dbtr>
+        <Cdtr>
+          <Pty>
+            <Nm>LARKSPUR DEMO OPTICS LLC</Nm>
+          </Pty>
+        </Cdtr>
+      </RtrChain>
+      <RtrRsnInf>
+        <Rsn>
+          <Cd>AC04</Cd>
+        </Rsn>
+      </RtrRsnInf>
+    </TxInf>
+  </PmtRtr>
+</Document>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08"><FIToFICstmrCdtTrf><GrpHdr><MsgId>SYN-MSG-0001</MsgId><CreDtTm>2026-12-15T09:30:00+00:00</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>INDA</SttlmMtd></SttlmInf></GrpHdr>
+<CdtTrfTxInf><PmtId><InstrId>SYNREF0001</InstrId><EndToEndId>SYN-E2E-0001</EndToEndId></PmtId><PmtTpInf><LclInstrm><Prtry>CRED</Prtry></LclInstrm></PmtTpInf>
+<IntrBkSttlmAmt Ccy="EUR">1000</IntrBkSttlmAmt><IntrBkSttlmDt>2027-02-28</IntrBkSttlmDt><ChrgBr>SHAR</ChrgBr><InstgAgt><FinInstnId><BICFI>SYNAUS30XXX</BICFI></FinInstnId></InstgAgt><InstdAgt><FinInstnId><BICFI>SYNBGB20XXX</BICFI></FinInstnId></InstdAgt>
+<Dbtr><Nm>ALPHA SYNTHETIC LTD</Nm></Dbtr><DbtrAgt><FinInstnId><BICFI>SYNAUS30XXX</BICFI></FinInstnId></DbtrAgt><CdtrAgt><FinInstnId><BICFI>SYNBGB20XXX</BICFI></FinInstnId></CdtrAgt><Cdtr><Nm>BETA SYNTHETIC GMBH</Nm></Cdtr>
+</CdtTrfTxInf></FIToFICstmrCdtTrf></Document>

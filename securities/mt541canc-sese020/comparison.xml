@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:sese.020.001.09">
+  <SctiesTxCxlReq>
+    <AcctOwnrTxId>
+      <SctiesSttlmTxId>
+        <TxId>FICT541B001</TxId>
+        <SctiesMvmntTp>RECE</SctiesMvmntTp>
+        <Pmt>APMT</Pmt>
+      </SctiesSttlmTxId>
+    </AcctOwnrTxId>
+    <SfkpgAcct><Id>FICT-000222</Id></SfkpgAcct>
+    <TxDtls>
+      <FinInstrmId>
+        <ISIN>GB00FICT0021</ISIN>
+        <Desc>FICTITIOUS TREASURY 2 PCT 2031</Desc>
+      </FinInstrmId>
+      <TradDt><Dt><DtTm>2026-02-06T14:30:00</DtTm></Dt></TradDt>
+      <SttlmDt><Dt><Dt>2026-02-10</Dt></Dt></SttlmDt>
+      <SttlmQty><Qty><FaceAmt>250000</FaceAmt></Qty></SttlmQty>
+      <SttlmAmt>
+        <Amt Ccy="GBP">248750</Amt>
+        <CdtDbtInd>DBIT</CdtDbtInd>
+      </SttlmAmt>
+      <DlvrgSttlmPties>
+        <Dpstry><Id><AnyBIC>FCSDGB2L</AnyBIC></Id></Dpstry>
+        <Pty1>
+          <Id><AnyBIC>CPTYUS33</AnyBIC></Id>
+          <SfkpgAcct><Id>FICT-CP-777</Id></SfkpgAcct>
+        </Pty1>
+      </DlvrgSttlmPties>
+    </TxDtls>
+  </SctiesTxCxlReq>
+</Document>

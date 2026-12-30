@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:sese.025.001.13">
+  <SctiesSttlmTxConf>
+    <TxIdDtls>
+      <AcctOwnrTxId>FICT540A001</AcctOwnrTxId>
+      <SctiesMvmntTp>RECE</SctiesMvmntTp>
+      <Pmt>FREE</Pmt>
+    </TxIdDtls>
+    <TradDtls>
+      <TradDt><Dt><Dt>2026-01-02</Dt></Dt></TradDt>
+      <SttlmDt><Dt><Dt>2026-01-05</Dt></Dt></SttlmDt>
+      <FctvSttlmDt><Dt><Dt>2026-01-05</Dt></Dt></FctvSttlmDt>
+    </TradDtls>
+    <FinInstrmId>
+      <ISIN>US00FICT0016</ISIN>
+    </FinInstrmId>
+    <QtyAndAcctDtls>
+      <SttldQty><Qty><Unit>1000</Unit></Qty></SttldQty>
+      <SfkpgAcct><Id>FICT-000111</Id></SfkpgAcct>
+    </QtyAndAcctDtls>
+    <SttlmParams>
+      <SctiesTxTp><Cd>TRAD</Cd></SctiesTxTp>
+    </SttlmParams>
+    <DlvrgSttlmPties>
+      <Dpstry><Id><AnyBIC>FCSDUS33</AnyBIC></Id></Dpstry>
+      <Pty1><Id><AnyBIC>CPTYUS33</AnyBIC></Id></Pty1>
+    </DlvrgSttlmPties>
+  </SctiesSttlmTxConf>
+</Document>

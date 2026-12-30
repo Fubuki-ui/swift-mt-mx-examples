@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:sese.023.001.13">
+  <SctiesSttlmTxInstr>
+    <TxId>FICT542C001</TxId>
+    <SttlmTpAndAddtlParams>
+      <SctiesMvmntTp>DELI</SctiesMvmntTp>
+      <Pmt>FREE</Pmt>
+    </SttlmTpAndAddtlParams>
+    <Lnkgs>
+      <PrcgPos><Cd>WITH</Cd></PrcgPos>
+      <Ref><SctiesSttlmTxId>FICT542C000</SctiesSttlmTxId></Ref>
+    </Lnkgs>
+    <TradDtls>
+      <TradDt><Dt><Dt>2026-03-10</Dt></Dt></TradDt>
+      <SttlmDt><Dt><Dt>2026-03-13</Dt></Dt></SttlmDt>
+    </TradDtls>
+    <FinInstrmId>
+      <ISIN>FR00FICT0032</ISIN>
+    </FinInstrmId>
+    <QtyAndAcctDtls>
+      <SttlmQty><Qty><Unit>5000</Unit></Qty></SttlmQty>
+      <SfkpgAcct><Id>FICT-000333</Id></SfkpgAcct>
+      <SfkpgPlc>
+        <SfkpgPlcFrmt><TpAndId><SfkpgPlcTp>NCSD</SfkpgPlcTp><Id>FCSDFRPP</Id></TpAndId></SfkpgPlcFrmt>
+      </SfkpgPlc>
+    </QtyAndAcctDtls>
+    <SttlmParams>
+      <SctiesTxTp><Cd>OWNE</Cd></SctiesTxTp>
+    </SttlmParams>
+    <DlvrgSttlmPties>
+      <Dpstry><Id><AnyBIC>FCSDFRPP</AnyBIC></Id></Dpstry>
+      <Pty1><Id><AnyBIC>CUSTGB2L</AnyBIC></Id></Pty1>
+      <Pty2><Id><AnyBIC>TESTUS33</AnyBIC></Id></Pty2>
+    </DlvrgSttlmPties>
+    <RcvgSttlmPties>
+      <Dpstry><Id><AnyBIC>FCSDFRPP</AnyBIC></Id></Dpstry>
+      <Pty1><Id><AnyBIC>CPTYFRPP</AnyBIC></Id></Pty1>
+      <Pty2><Id><PrtryId><Id>CUST0042</Id><Issr>FICT</Issr><SchmeNm>CUSTID</SchmeNm></PrtryId></Id></Pty2>
+      <Pty3><Id><NmAndAdr><Nm>Fictitious Pension Fund</Nm></NmAndAdr></Id></Pty3>
+    </RcvgSttlmPties>
+  </SctiesSttlmTxInstr>
+</Document>

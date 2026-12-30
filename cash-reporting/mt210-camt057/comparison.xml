@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:camt.057.001.06">
+  <NtfctnToRcv>
+    <GrpHdr>
+      <MsgId>NTC2612141610</MsgId>
+      <CreDtTm>2026-12-14T16:10:00-05:00</CreDtTm>
+    </GrpHdr>
+    <Ntfctn>
+      <Id>NTC2612141610</Id>
+      <Acct>
+        <Id>
+          <Othr>
+            <Id>DEMO-USD-700481</Id>
+          </Othr>
+        </Id>
+        <Ccy>USD</Ccy>
+      </Acct>
+      <AcctOwnr>
+        <Agt>
+          <FinInstnId>
+            <BICFI>XANDUS30XXX</BICFI>
+          </FinInstnId>
+        </Agt>
+      </AcctOwnr>
+      <AcctSvcr>
+        <FinInstnId>
+          <BICFI>QVLTUS30XXX</BICFI>
+        </FinInstnId>
+      </AcctSvcr>
+      <TtlAmt Ccy="USD">1200000.50</TtlAmt>
+      <Itm>
+        <Id>FUND261215B</Id>
+        <EndToEndId>FUND261215B</EndToEndId>
+        <Amt Ccy="USD">1200000.50</Amt>
+        <XpctdValDt>2026-12-15</XpctdValDt>
+        <DbtrAgt>
+          <FinInstnId>
+            <BICFI>QMIRUS30XXX</BICFI>
+          </FinInstnId>
+        </DbtrAgt>
+      </Itm>
+    </Ntfctn>
+  </NtfctnToRcv>
+</Document>

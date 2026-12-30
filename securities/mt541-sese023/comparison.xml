@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:sese.023.001.13">
+  <SctiesSttlmTxInstr>
+    <TxId>FICT541B001</TxId>
+    <SttlmTpAndAddtlParams>
+      <SctiesMvmntTp>RECE</SctiesMvmntTp>
+      <Pmt>APMT</Pmt>
+    </SttlmTpAndAddtlParams>
+    <TradDtls>
+      <TradDt><Dt><DtTm>2026-02-06T14:30:00</DtTm></Dt></TradDt>
+      <SttlmDt><Dt><Dt>2026-02-10</Dt></Dt></SttlmDt>
+      <DealPric>
+        <Tp><ValTp>PARV</ValTp></Tp>
+        <Val><Rate>99.5</Rate></Val>
+      </DealPric>
+      <SttlmInstrPrcgAddtlDtls>PARTIAL SETTLEMENT NOT ALLOWED</SttlmInstrPrcgAddtlDtls>
+    </TradDtls>
+    <FinInstrmId>
+      <ISIN>GB00FICT0021</ISIN>
+      <Desc>Fictitious Treasury 2 pct 2031</Desc>
+    </FinInstrmId>
+    <QtyAndAcctDtls>
+      <SttlmQty><Qty><FaceAmt>250000</FaceAmt></Qty></SttlmQty>
+      <SfkpgAcct><Id>FICT-000222</Id></SfkpgAcct>
+    </QtyAndAcctDtls>
+    <SttlmParams>
+      <SctiesTxTp><Cd>TRAD</Cd></SctiesTxTp>
+      <PrtlSttlmInd>NPAR</PrtlSttlmInd>
+    </SttlmParams>
+    <DlvrgSttlmPties>
+      <Dpstry><Id><AnyBIC>FCSDGB2LXXX</AnyBIC></Id></Dpstry>
+      <Pty1>
+        <Id><AnyBIC>CPTYUS33</AnyBIC></Id>
+        <SfkpgAcct><Id>FICT-CP-777</Id></SfkpgAcct>
+      </Pty1>
+      <Pty2><Id><AnyBIC>SELLGB2L</AnyBIC></Id></Pty2>
+    </DlvrgSttlmPties>
+    <RcvgSttlmPties>
+      <Pty1><Id><AnyBIC>CUSTGB2L</AnyBIC></Id></Pty1>
+    </RcvgSttlmPties>
+    <SttlmAmt>
+      <Amt Ccy="GBP">248750.00</Amt>
+      <CdtDbtInd>DBIT</CdtDbtInd>
+    </SttlmAmt>
+    <OthrAmts>
+      <TradAmt><Amt Ccy="GBP">248750</Amt></TradAmt>
+    </OthrAmts>
+  </SctiesSttlmTxInstr>
+</Document>

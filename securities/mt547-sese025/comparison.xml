@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:sese.025.001.13">
+  <SctiesSttlmTxConf>
+    <TxIdDtls>
+      <AcctOwnrTxId>FICT543D001</AcctOwnrTxId>
+      <SctiesMvmntTp>DELI</SctiesMvmntTp>
+      <Pmt>APMT</Pmt>
+    </TxIdDtls>
+    <TradDtls>
+      <TradDt><Dt><Dt>2026-04-16</Dt></Dt></TradDt>
+      <SttlmDt><Dt><Dt>2026-04-20</Dt></Dt></SttlmDt>
+      <FctvSttlmDt><Dt><Dt>2026-04-20</Dt></Dt></FctvSttlmDt>
+    </TradDtls>
+    <FinInstrmId>
+      <ISIN>DE00FICT0047</ISIN>
+    </FinInstrmId>
+    <QtyAndAcctDtls>
+      <SttldQty><Qty><FaceAmt>100000</FaceAmt></Qty></SttldQty>
+      <SfkpgAcct><Id>FICT-000444</Id></SfkpgAcct>
+    </QtyAndAcctDtls>
+    <SttlmParams>
+      <SctiesTxTp><Cd>TRAD</Cd></SctiesTxTp>
+    </SttlmParams>
+    <RcvgSttlmPties>
+      <Dpstry><Id><AnyBIC>FCSDDEFF</AnyBIC></Id></Dpstry>
+      <Pty1><Id><AnyBIC>CPTYDEFF</AnyBIC></Id></Pty1>
+    </RcvgSttlmPties>
+    <SttldAmt>
+      <Amt Ccy="EUR">101850</Amt>
+      <CdtDbtInd>CRDT</CdtDbtInd>
+    </SttldAmt>
+  </SctiesSttlmTxConf>
+</Document>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08"><FIToFICstmrCdtTrf><GrpHdr><MsgId>SYN-MSG-0001</MsgId><CreDtTm>2026-12-15T09:30:00+00:00</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>INDA</SttlmMtd></SttlmInf></GrpHdr>
+<CdtTrfTxInf><PmtId><InstrId>PX10326121501</InstrId><EndToEndId>SYN-E2E-0001</EndToEndId><UETR>ca37111e-4e75-439d-bf3f-f9c3a4820f79</UETR></PmtId><PmtTpInf><LclInstrm><Prtry>CRED</Prtry></LclInstrm></PmtTpInf>
+<IntrBkSttlmAmt Ccy="USD">18425.50</IntrBkSttlmAmt><IntrBkSttlmDt>2026-12-15</IntrBkSttlmDt><ChrgBr>SHAR</ChrgBr>
+<InstgAgt><FinInstnId><BICFI>XANDUS30XXX</BICFI></FinInstnId></InstgAgt><InstdAgt><FinInstnId><BICFI>QVLTUS30XXX</BICFI></FinInstnId></InstdAgt>
+<Dbtr><Nm>LARKSPUR DEMO OPTICS LLC</Nm></Dbtr><DbtrAcct><Id><Othr><Id>D-103-100731</Id></Othr></Id></DbtrAcct><DbtrAgt><FinInstnId><BICFI>ZYRAUS30XXX</BICFI></FinInstnId></DbtrAgt><CdtrAgt><FinInstnId><BICFI>QPEKUS30XXX</BICFI></FinInstnId></CdtrAgt>
+<Cdtr><Nm>MALLOW DEMO GLASS LTD</Nm></Cdtr><CdtrAcct><Id><Othr><Id>C-103-803241</Id></Othr></Id></CdtrAcct>
+<RmtInf><Ustrd>INVOICE GL-6814 DATED 20261208</Ustrd></RmtInf>
+</CdtTrfTxInf></FIToFICstmrCdtTrf></Document>

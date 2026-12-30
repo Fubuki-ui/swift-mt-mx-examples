@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.08"><FIToFICstmrCdtTrf><GrpHdr><MsgId>SYN-MSG-0001</MsgId><CreDtTm>2026-12-15T09:30:00+00:00</CreDtTm><NbOfTxs>1</NbOfTxs><SttlmInf><SttlmMtd>INDA</SttlmMtd></SttlmInf></GrpHdr>
+<CdtTrfTxInf><PmtId><InstrId>SYNREF0006</InstrId><EndToEndId>SYN-E2E-0001</EndToEndId></PmtId>
+<PmtTpInf><SvcLvl><Cd>SDVA</Cd></SvcLvl><LclInstrm><Prtry>CRED</Prtry></LclInstrm></PmtTpInf>
+<IntrBkSttlmAmt Ccy="EUR">994.50</IntrBkSttlmAmt><IntrBkSttlmDt>2027-03-04</IntrBkSttlmDt><InstdAmt Ccy="EUR">1000.00</InstdAmt><ChrgBr>CRED</ChrgBr>
+<ChrgsInf><Amt Ccy="EUR">5.50</Amt><Agt><FinInstnId><BICFI>SYNINL2AXXX</BICFI></FinInstnId></Agt></ChrgsInf><InstgAgt><FinInstnId><BICFI>SYNAUS30XXX</BICFI></FinInstnId></InstgAgt><InstdAgt><FinInstnId><BICFI>SYNBGB20XXX</BICFI></FinInstnId></InstdAgt>
+<Dbtr><Nm>IOTA SYNTHETIC BV</Nm></Dbtr><DbtrAcct><Id><Othr><Id>SYN-ACC-53</Id></Othr></Id></DbtrAcct><DbtrAgt><FinInstnId><BICFI>SYNINL2AXXX</BICFI></FinInstnId></DbtrAgt><CdtrAgt><FinInstnId><BICFI>SYNJDEFFXXX</BICFI></FinInstnId></CdtrAgt>
+<Cdtr><Nm>KAPPA SYNTHETIC GMBH</Nm></Cdtr><CdtrAcct><Id><Othr><Id>SYN-ACC-62</Id></Othr></Id></CdtrAcct>
+<InstrForCdtrAgt><InstrInf>SYNTHETIC INSTRUCTION</InstrInf></InstrForCdtrAgt>
+<RgltryRptg><Dtls><Inf>/BENEFRES/DE</Inf></Dtls></RgltryRptg>
+<RmtInf><Ustrd>SYNTHETIC INVOICE 12</Ustrd></RmtInf>
+</CdtTrfTxInf></FIToFICstmrCdtTrf></Document>
